@@ -1,0 +1,349 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.56,0:00:04.64,Default,,0,0,0,,Water...
+Dialogue: 0,0:00:04.72,0:00:06.00,Default,,0,0,0,,Earth...
+Dialogue: 0,0:00:06.08,0:00:07.88,Default,,0,0,0,,Fire...
+Dialogue: 0,0:00:07.96,0:00:10.20,Default,,0,0,0,,Air.
+Dialogue: 0,0:00:10.28,0:00:11.52,Default,,0,0,0,,Long ago...
+Dialogue: 0,0:00:11.60,0:00:14.12,Default,,0,0,0,,The four nations lived\Ntogether in harmony.
+Dialogue: 0,0:00:14.20,0:00:18.28,Default,,0,0,0,,Then everything changed\Nwhen the Fire Nation attacked.
+Dialogue: 0,0:00:18.36,0:00:22.20,Default,,0,0,0,,Only the Avatar, master of\Nall four elements, could stop them.
+Dialogue: 0,0:00:22.64,0:00:24.16,Default,,0,0,0,,But when the world\Nneeded him most
+Dialogue: 0,0:00:24.24,0:00:26.28,Default,,0,0,0,,he vanished.
+Dialogue: 0,0:00:26.36,0:00:29.56,Default,,0,0,0,,A hundred years passed, and my brother\Nand I discovered the new Avatar...
+Dialogue: 0,0:00:29.64,0:00:31.32,Default,,0,0,0,,An airbender named Aang.
+Dialogue: 0,0:00:31.52,0:00:33.76,Default,,0,0,0,,And although his airbending\Nskills are great
+Dialogue: 0,0:00:33.84,0:00:36.24,Default,,0,0,0,,he has a lot to learn before\Nhe's ready to save anyone.
+Dialogue: 0,0:00:36.32,0:00:37.44,Default,,0,0,0,,Oof.
+Dialogue: 0,0:00:37.56,0:00:40.88,Default,,0,0,0,,But I believe\NAang can save the world.
+Dialogue: 0,0:00:48.40,0:00:49.72,Default,,0,0,0,,What about the invasion?
+Dialogue: 0,0:00:49.84,0:00:52.16,Default,,0,0,0,,We'll join up with my dad\Nand the invasion force
+Dialogue: 0,0:00:52.24,0:00:53.84,Default,,0,0,0,,on the day of the eclipse.
+Dialogue: 0,0:00:53.96,0:00:55.80,Default,,0,0,0,,Keep quiet.
+Dialogue: 0,0:00:55.92,0:00:58.60,Default,,0,0,0,,We're in enemy territory.
+Dialogue: 0,0:00:58.72,0:01:01.64,Default,,0,0,0,,What we need is some\Nnew clothes.
+Dialogue: 0,0:01:01.76,0:01:03.60,Default,,0,0,0,,Yeah, blending in\Nis better than hiding out.
+Dialogue: 0,0:01:03.72,0:01:05.52,Default,,0,0,0,,If we get Fire Nation disguises
+Dialogue: 0,0:01:05.64,0:01:08.24,Default,,0,0,0,,we'll be just as safe\Nas we would be hiding in a cave.
+Dialogue: 0,0:01:08.36,0:01:10.36,Default,,0,0,0,,Ta-da,\Nnormal kid.
+Dialogue: 0,0:01:11.40,0:01:12.36,Default,,0,0,0,,How do I look?
+Dialogue: 0,0:01:27.12,0:01:28.44,Default,,0,0,0,,Momo?
+Dialogue: 0,0:01:30.16,0:01:33.16,Default,,0,0,0,,Momo?
+Dialogue: 0,0:01:35.36,0:01:38.92,Default,,0,0,0,,You found me, buddy.
+Dialogue: 0,0:01:39.04,0:01:41.08,Default,,0,0,0,,Hey, guys, I think\Nthis river's polluted.
+Dialogue: 0,0:01:50.12,0:01:53.24,Default,,0,0,0,,Well, that explains why I can't\Ncatch a fish around here.
+Dialogue: 0,0:01:53.32,0:01:57.20,Default,,0,0,0,,Because normally my fishing\Nskills are... Off the hook.
+Dialogue: 0,0:01:57.28,0:01:59.36,Default,,0,0,0,,Get it,\Nlike a fishing hook?
+Dialogue: 0,0:01:59.56,0:02:01.84,Default,,0,0,0,,Too bad your skills aren't\Non the hook.
+Dialogue: 0,0:02:06.08,0:02:09.52,Default,,0,0,0,,It looks like we'll need to go\Nsomewhere else to get food.
+Dialogue: 0,0:02:09.60,0:02:12.32,Default,,0,0,0,,Assuming that'll fit into\NSokka's master schedule.
+Dialogue: 0,0:02:12.48,0:02:14.56,Default,,0,0,0,,It's doable.
+Dialogue: 0,0:02:14.68,0:02:16.84,Default,,0,0,0,,But that means only two\Npotty breaks today.
+Dialogue: 0,0:02:16.96,0:02:19.28,Default,,0,0,0,,Hey, maybe we can\Nget food there.
+Dialogue: 0,0:02:24.04,0:02:26.44,Default,,0,0,0,,Now you look just like\Na little hill with horns.
+Dialogue: 0,0:02:26.56,0:02:27.96,Default,,0,0,0,,Bye, buddy.
+Dialogue: 0,0:02:31.36,0:02:33.52,Default,,0,0,0,,I don't feel anything.
+Dialogue: 0,0:02:33.64,0:02:35.00,Default,,0,0,0,,Where's this village?
+Dialogue: 0,0:02:35.12,0:02:36.64,Default,,0,0,0,,It's in the middle\Nof the river.
+Dialogue: 0,0:02:36.76,0:02:38.04,Default,,0,0,0,,Sure is.
+Dialogue: 0,0:02:38.16,0:02:39.48,Default,,0,0,0,,My name's Dock.
+Dialogue: 0,0:02:39.60,0:02:41.00,Default,,0,0,0,,Mind if I ask who you are?
+Dialogue: 0,0:02:41.12,0:02:45.00,Default,,0,0,0,,We're, um, from the Earth\NKingdom colonies.
+Dialogue: 0,0:02:45.12,0:02:46.88,Default,,0,0,0,,Wow, colonials.
+Dialogue: 0,0:02:47.20,0:02:49.48,Default,,0,0,0,,Hop on, I'll give you a ride\Ninto town.
+Dialogue: 0,0:02:52.08,0:02:54.04,Default,,0,0,0,,Why do you guys\Nlive on the river?
+Dialogue: 0,0:02:54.16,0:02:55.96,Default,,0,0,0,,Because we're a fishing town.
+Dialogue: 0,0:02:56.08,0:02:58.68,Default,,0,0,0,,At least that's how it was\Nbefore the factory moved in.
+Dialogue: 0,0:02:58.80,0:03:01.32,Default,,0,0,0,,Army makes their metal there.
+Dialogue: 0,0:03:01.44,0:03:04.48,Default,,0,0,0,,Moved in a few years ago and\Nstarted gunking up our river.
+Dialogue: 0,0:03:04.60,0:03:07.28,Default,,0,0,0,,Now our little village is\Nstruggling to survive.
+Dialogue: 0,0:03:13.04,0:03:16.52,Default,,0,0,0,,Thanks for the ride.
+Dialogue: 0,0:03:16.64,0:03:18.76,Default,,0,0,0,,Look at this place.
+Dialogue: 0,0:03:18.88,0:03:20.44,Default,,0,0,0,,It's so sad.
+Dialogue: 0,0:03:20.56,0:03:23.32,Default,,0,0,0,,We have to do something to help.
+Dialogue: 0,0:03:23.44,0:03:25.80,Default,,0,0,0,,No, we can't waste\Nour time here.
+Dialogue: 0,0:03:25.92,0:03:28.40,Default,,0,0,0,,We have a bigger mission\Nthat we need to stay focused on.
+Dialogue: 0,0:03:28.52,0:03:30.72,Default,,0,0,0,,These people are on their own.
+Dialogue: 0,0:03:30.84,0:03:34.32,Default,,0,0,0,,These people are starving,\Nbut you turn your back on them?
+Dialogue: 0,0:03:34.44,0:03:36.88,Default,,0,0,0,,How can you be so cold\Nand heartless?
+Dialogue: 0,0:03:37.00,0:03:39.92,Default,,0,0,0,,I'm not turning my back,\NI'm just being realistic.
+Dialogue: 0,0:03:40.04,0:03:42.96,Default,,0,0,0,,We can't go around helping every\Nrinky-dink town we wander into.
+Dialogue: 0,0:03:43.08,0:03:45.64,Default,,0,0,0,,We'll be helping them all\Nby taking out the Fire Lord.
+Dialogue: 0,0:03:45.76,0:03:47.20,Default,,0,0,0,,Hey, loudmouth...
+Dialogue: 0,0:03:47.32,0:03:49.32,Default,,0,0,0,,Maybe we should be\Na little quieter
+Dialogue: 0,0:03:49.44,0:03:52.16,Default,,0,0,0,,When we talk about taking out\Nthe Fire Lord.
+Dialogue: 0,0:03:52.28,0:03:54.36,Default,,0,0,0,,Come on, Katara,\Nbe reasonable about this.
+Dialogue: 0,0:03:54.48,0:03:56.16,Default,,0,0,0,,You know our mission\Nhas to come first.
+Dialogue: 0,0:03:56.28,0:03:58.60,Default,,0,0,0,,I guess so.
+Dialogue: 0,0:03:58.72,0:04:00.16,Default,,0,0,0,,Let's just get\Nwhat we need and go.
+Dialogue: 0,0:04:06.68,0:04:08.76,Default,,0,0,0,,Hey, Dock, you work here too?
+Dialogue: 0,0:04:08.88,0:04:11.20,Default,,0,0,0,,I'm not Dock, I'm Shoe.
+Dialogue: 0,0:04:11.32,0:04:13.20,Default,,0,0,0,,Dock's my brother.
+Dialogue: 0,0:04:13.32,0:04:14.76,Default,,0,0,0,,But we just saw you.
+Dialogue: 0,0:04:14.88,0:04:16.80,Default,,0,0,0,,You're even wearing\Nthe same clothes.
+Dialogue: 0,0:04:16.92,0:04:18.80,Default,,0,0,0,,The only difference is your hat.
+Dialogue: 0,0:04:18.92,0:04:21.96,Default,,0,0,0,,Dock works on the Docks,\Nthat's why they call him "Dock."
+Dialogue: 0,0:04:22.08,0:04:24.88,Default,,0,0,0,,And I work in the shop,\Nthat's why they call me "Shoe."
+Dialogue: 0,0:04:25.00,0:04:26.12,Default,,0,0,0,,I don't get it.
+Dialogue: 0,0:04:26.24,0:04:28.72,Default,,0,0,0,,Me neither.
+Dialogue: 0,0:04:28.84,0:04:30.68,Default,,0,0,0,,What can I get you?
+Dialogue: 0,0:04:32.00,0:04:33.92,Default,,0,0,0,,Hey, I'll give you\Na special deal.
+Dialogue: 0,0:04:34.04,0:04:38.60,Default,,0,0,0,,If you buy three fish,\NI'll throw in a clam for free.
+Dialogue: 0,0:04:40.56,0:04:43.72,Default,,0,0,0,,We'll just take the fish.
+Dialogue: 0,0:04:43.84,0:04:47.44,Default,,0,0,0,,Mind telling your brother\Nwe need a ride back to shore?
+Dialogue: 0,0:04:47.56,0:04:49.08,Default,,0,0,0,,Hey, colonials.
+Dialogue: 0,0:04:49.20,0:04:51.12,Default,,0,0,0,,My brother says you need a lift.
+Dialogue: 0,0:04:54.88,0:04:57.40,Default,,0,0,0,,Can you spare some food?
+Dialogue: 0,0:04:57.52,0:05:00.32,Default,,0,0,0,,I wish I could help more.
+Dialogue: 0,0:05:16.28,0:05:19.32,Default,,0,0,0,,Our detour into town today\Nhas completely thrown off our schedule.
+Dialogue: 0,0:05:19.44,0:05:23.28,Default,,0,0,0,,It's gonna take some serious\Nfinagling to get us back on track.
+Dialogue: 0,0:05:23.40,0:05:26.56,Default,,0,0,0,,Finagle away,\No schedule master.
+Dialogue: 0,0:05:26.68,0:05:27.68,Default,,0,0,0,,Well, for starters, it looks like we'll
+Dialogue: 0,0:05:27.76,0:05:29.64,Default,,0,0,0,,need to wake up 43 minutes earlier\Nevery day.
+Dialogue: 0,0:05:29.76,0:05:31.76,Default,,0,0,0,,43 minutes?
+Dialogue: 0,0:05:31.88,0:05:33.80,Default,,0,0,0,,Look, we only have a few weeks to get to
+Dialogue: 0,0:05:33.88,0:05:36.20,Default,,0,0,0,,the Fire Lord in time for the invasion\Nand the eclipse
+Dialogue: 0,0:05:36.32,0:05:38.24,Default,,0,0,0,,which, by the way,\Nonly lasts for eight minutes.
+Dialogue: 0,0:05:38.36,0:05:40.08,Default,,0,0,0,,And we just lost a whole day.
+Dialogue: 0,0:05:40.20,0:05:42.76,Default,,0,0,0,,So if we want to make up\Nthe time and stay on schedule
+Dialogue: 0,0:05:42.88,0:05:44.12,Default,,0,0,0,,we have to wake up early.
+Dialogue: 0,0:05:44.24,0:05:46.48,Default,,0,0,0,,Well, I'm not\Nwaking up early.
+Dialogue: 0,0:05:46.60,0:05:49.52,Default,,0,0,0,,Or we could just cut out\Nall of our eating breaks.
+Dialogue: 0,0:05:49.64,0:05:51.40,Default,,0,0,0,,-What?\N-No way. Forget it.
+Dialogue: 0,0:05:51.52,0:05:53.60,Default,,0,0,0,,I got it, how's this?
+Dialogue: 0,0:05:53.72,0:05:56.28,Default,,0,0,0,,From now on, we'll take\Nfood breaks and potty breaks
+Dialogue: 0,0:05:56.40,0:05:57.76,Default,,0,0,0,,at the same time.
+Dialogue: 0,0:05:57.88,0:05:59.04,Default,,0,0,0,,Ew.
+Dialogue: 0,0:05:59.16,0:06:01.32,Default,,0,0,0,,Hey, it might be gross,\Nbut it's efficient.
+Dialogue: 0,0:06:01.44,0:06:04.00,Default,,0,0,0,,Either way, we have to\Nleave here first thing tomorrow morning.
+Dialogue: 0,0:06:12.36,0:06:13.40,Default,,0,0,0,,What's the matter, Katara?
+Dialogue: 0,0:06:13.52,0:06:15.36,Default,,0,0,0,,I think Appa's sick.
+Dialogue: 0,0:06:15.48,0:06:17.92,Default,,0,0,0,,What, Appa's sick?\NThat's awful.
+Dialogue: 0,0:06:18.04,0:06:21.24,Default,,0,0,0,,Wow, Sokka, I didn't\Nrealize you cared so much.
+Dialogue: 0,0:06:21.36,0:06:22.96,Default,,0,0,0,,Of course I care.
+Dialogue: 0,0:06:23.08,0:06:27.92,Default,,0,0,0,,I might as well just\Nthrow our schedule away now.
+Dialogue: 0,0:06:28.04,0:06:32.28,Default,,0,0,0,,And I'm concerned because my\Nbig, furry friend doesn't feel well.
+Dialogue: 0,0:06:32.40,0:06:33.68,Default,,0,0,0,,He must've gotten sick
+Dialogue: 0,0:06:33.80,0:06:35.36,Default,,0,0,0,,from being in the\Npolluted water.
+Dialogue: 0,0:06:35.48,0:06:36.64,Default,,0,0,0,,He doesn't look sick.
+Dialogue: 0,0:06:36.76,0:06:38.36,Default,,0,0,0,,Are you OK, buddy?
+Dialogue: 0,0:06:40.52,0:06:42.00,Default,,0,0,0,,His tongue is purple.
+Dialogue: 0,0:06:42.12,0:06:43.44,Default,,0,0,0,,That can't be good.
+Dialogue: 0,0:06:43.56,0:06:45.08,Default,,0,0,0,,Katara, can you heal him?
+Dialogue: 0,0:06:45.20,0:06:47.04,Default,,0,0,0,,It looks like he needs\Nsome medicine.
+Dialogue: 0,0:06:47.16,0:06:50.32,Default,,0,0,0,,Maybe we can find\Nthe right herbs in town.
+Dialogue: 0,0:06:53.80,0:06:57.40,Default,,0,0,0,,Is it just me, or\Ndoes this place seem different?
+Dialogue: 0,0:06:57.52,0:07:00.08,Default,,0,0,0,,Yeah,\Nare the people happier?
+Dialogue: 0,0:07:05.48,0:07:07.76,Default,,0,0,0,,Hey, Shoe, what's\Ngoing on with everyone today?
+Dialogue: 0,0:07:07.88,0:07:11.56,Default,,0,0,0,,Something amazing happened\Nlast night.
+Dialogue: 0,0:07:11.68,0:07:15.60,Default,,0,0,0,,Food was delivered to our village by\Na mysterious and wonderful person.
+Dialogue: 0,0:07:15.72,0:07:17.80,Default,,0,0,0,,The Painted Lady.
+Dialogue: 0,0:07:17.92,0:07:18.88,Default,,0,0,0,,The painted who now?
+Dialogue: 0,0:07:18.96,0:07:20.76,Default,,0,0,0,,The Painted Lady.
+Dialogue: 0,0:07:20.88,0:07:22.96,Default,,0,0,0,,She's part of our town's lore.
+Dialogue: 0,0:07:23.08,0:07:24.68,Default,,0,0,0,,They say she's a river spirit
+Dialogue: 0,0:07:24.80,0:07:27.48,Default,,0,0,0,,who watches over our town\Nin times of need.
+Dialogue: 0,0:07:27.60,0:07:29.28,Default,,0,0,0,,I always thought she was\Njust a legend.
+Dialogue: 0,0:07:29.40,0:07:31.76,Default,,0,0,0,,Until now.
+Dialogue: 0,0:07:31.88,0:07:33.36,Default,,0,0,0,,See, we don't need to help\Nthese people,
+Dialogue: 0,0:07:33.44,0:07:35.28,Default,,0,0,0,,they already have someone to help them.
+Dialogue: 0,0:07:35.40,0:07:37.72,Default,,0,0,0,,All we need is medicine\Nfor our sick friend.
+Dialogue: 0,0:07:37.84,0:07:39.04,Default,,0,0,0,,Medicine?
+Dialogue: 0,0:07:39.16,0:07:42.36,Default,,0,0,0,,Sorry, all the medicine we have\Ngoes to the factory.
+Dialogue: 0,0:07:42.48,0:07:45.36,Default,,0,0,0,,That's why there's so many\Nsick people in our village.
+Dialogue: 0,0:07:45.48,0:07:48.12,Default,,0,0,0,,Looks like we need to stay\Nanother night so Appa can rest.
+Dialogue: 0,0:07:48.24,0:07:50.24,Default,,0,0,0,,I guess you're right.
+Dialogue: 0,0:07:50.36,0:07:52.72,Default,,0,0,0,,You got any more food to sell?
+Dialogue: 0,0:07:52.84,0:07:56.20,Default,,0,0,0,,Would you like the one-headed\Nfish or the two-headed fish?
+Dialogue: 0,0:07:56.32,0:07:59.16,Default,,0,0,0,,Two-headed.
+Dialogue: 0,0:07:59.28,0:08:01.60,Default,,0,0,0,,What, you get more\Nfor your money that way.
+Dialogue: 0,0:08:40.84,0:08:44.20,Default,,0,0,0,,Thank you, Painted Lady.
+Dialogue: 0,0:08:55.40,0:08:57.36,Default,,0,0,0,,Hi, Dock, is Shoe around?
+Dialogue: 0,0:08:57.48,0:09:01.80,Default,,0,0,0,,Let me check...
+Dialogue: 0,0:09:01.92,0:09:04.40,Default,,0,0,0,,Hey there,\Nback again, are you?
+Dialogue: 0,0:09:04.52,0:09:06.08,Default,,0,0,0,,We need more food.
+Dialogue: 0,0:09:06.20,0:09:09.92,Default,,0,0,0,,Our friend is still sick and we\Ncan't leave until he's better.
+Dialogue: 0,0:09:10.04,0:09:11.88,Default,,0,0,0,,Well,\Nthat's too bad.
+Dialogue: 0,0:09:12.00,0:09:13.52,Default,,0,0,0,,Maybe if you guys are lucky
+Dialogue: 0,0:09:13.64,0:09:15.48,Default,,0,0,0,,the Painted Lady will\Nvisit you in the night
+Dialogue: 0,0:09:15.60,0:09:16.64,Default,,0,0,0,,and heal your friend.
+Dialogue: 0,0:09:16.76,0:09:19.00,Default,,0,0,0,,And maybe she'll cook us\Na midnight snack
+Dialogue: 0,0:09:19.12,0:09:20.52,Default,,0,0,0,,and we'll all have a sing-along.
+Dialogue: 0,0:09:20.64,0:09:22.88,Default,,0,0,0,,Yeah, maybe.
+Dialogue: 0,0:09:23.00,0:09:25.12,Default,,0,0,0,,You know, last night\Nshe visited us again.
+Dialogue: 0,0:09:25.24,0:09:27.24,Default,,0,0,0,,Healed most of our sick folks.
+Dialogue: 0,0:09:27.36,0:09:29.24,Default,,0,0,0,,Is that why this place\Nseems so festive?
+Dialogue: 0,0:09:29.36,0:09:32.68,Default,,0,0,0,,Yep, it's all because of\Nthe Painted Lady.
+Dialogue: 0,0:09:32.80,0:09:36.68,Default,,0,0,0,,Can you believe how much an entire\Nvillage can be affected by one lady?
+Dialogue: 0,0:09:36.80,0:09:38.28,Default,,0,0,0,,I mean, spirit?
+Dialogue: 0,0:09:38.40,0:09:39.96,Default,,0,0,0,,Well, I hope she returns\Nevery night.
+Dialogue: 0,0:09:40.08,0:09:42.56,Default,,0,0,0,,Otherwise this place would go\Nright back to the way it was.
+Dialogue: 0,0:09:42.64,0:09:44.28,Default,,0,0,0,,Why would you say that?
+Dialogue: 0,0:09:44.36,0:09:46.12,Default,,0,0,0,,Look how much better off\Nthese people are.
+Dialogue: 0,0:09:46.20,0:09:49.08,Default,,0,0,0,,Yeah, now, but without her, they wouldn't\Nbe able to fend for themselves.
+Dialogue: 0,0:09:49.32,0:09:51.32,Default,,0,0,0,,If she really wanted to help
+Dialogue: 0,0:09:51.44,0:09:54.12,Default,,0,0,0,,she would use her spirit magic\Nto blow up that factory.
+Dialogue: 0,0:09:54.24,0:09:58.00,Default,,0,0,0,,Ooh...
+Dialogue: 0,0:09:58.12,0:10:00.36,Default,,0,0,0,,Spirit magic doesn't work\Nthat way, Sokka.
+Dialogue: 0,0:10:00.48,0:10:05.72,Default,,0,0,0,,- It's more like...\N- Whoo...
+Dialogue: 0,0:10:05.84,0:10:08.48,Default,,0,0,0,,Whoo...
+Dialogue: 0,0:10:37.52,0:10:39.96,Default,,0,0,0,,What's the matter, buddy?
+Dialogue: 0,0:10:40.08,0:10:43.04,Default,,0,0,0,,It's her.
+Dialogue: 0,0:10:43.16,0:10:44.64,Default,,0,0,0,,Hello, Painted Lady spirit.
+Dialogue: 0,0:10:53.72,0:10:56.56,Default,,0,0,0,,Excuse me,\NI don't mean to bother you
+Dialogue: 0,0:10:56.68,0:11:00.20,Default,,0,0,0,,but my friend's sick and we're\Non kind of a tight schedule.
+Dialogue: 0,0:11:00.28,0:11:04.24,Default,,0,0,0,,Wait, but I'm the great bridge\Nbetween your world and mine.
+Dialogue: 0,0:11:10.40,0:11:13.16,Default,,0,0,0,,I know Hei Bai,\Nwe're close personal friends.
+Dialogue: 0,0:11:24.80,0:11:26.20,Default,,0,0,0,,Hey.
+Dialogue: 0,0:11:39.08,0:11:40.04,Default,,0,0,0,,My name's Aang.
+Dialogue: 0,0:11:40.12,0:11:43.08,Default,,0,0,0,,I'm the Avatar.
+Dialogue: 0,0:11:43.16,0:11:45.36,Default,,0,0,0,,Well, hello, Avatar.
+Dialogue: 0,0:11:45.44,0:11:48.60,Default,,0,0,0,,I wish I could talk,\Nbut I am very busy.
+Dialogue: 0,0:11:48.88,0:11:50.16,Default,,0,0,0,,Yeah, me too.
+Dialogue: 0,0:11:50.24,0:11:52.88,Default,,0,0,0,,I hate that.
+Dialogue: 0,0:11:52.96,0:11:55.20,Default,,0,0,0,,You know, you're really pretty\Nfor a spirit.
+Dialogue: 0,0:11:55.28,0:11:56.80,Default,,0,0,0,,I don't get to meet too many spirits,
+Dialogue: 0,0:11:56.88,0:11:59.56,Default,,0,0,0,,but the ones I do meet...\NNot very attractive.
+Dialogue: 0,0:12:00.08,0:12:02.40,Default,,0,0,0,,Thank you, but...
+Dialogue: 0,0:12:02.52,0:12:05.28,Default,,0,0,0,,You seem familiar, too.
+Dialogue: 0,0:12:05.40,0:12:07.00,Default,,0,0,0,,A lot of people say that.
+Dialogue: 0,0:12:07.12,0:12:09.84,Default,,0,0,0,,No, you really seem familiar.
+Dialogue: 0,0:12:09.96,0:12:13.76,Default,,0,0,0,,Look, I really should\Nget going.
+Dialogue: 0,0:12:17.28,0:12:19.44,Default,,0,0,0,,Katara?
+Dialogue: 0,0:12:19.56,0:12:20.76,Default,,0,0,0,,Hi, Aang.
+Dialogue: 0,0:12:20.88,0:12:23.48,Default,,0,0,0,,You're the Painted Lady?\NBut how?
+Dialogue: 0,0:12:23.60,0:12:26.76,Default,,0,0,0,,I wasn't at first, I was just\Ntrying to help the village.
+Dialogue: 0,0:12:26.88,0:12:29.00,Default,,0,0,0,,But since everyone thought\Nthat's who I was anyway...
+Dialogue: 0,0:12:29.12,0:12:33.72,Default,,0,0,0,,I guess I just kind of\Nbecame her.
+Dialogue: 0,0:12:33.84,0:12:35.96,Default,,0,0,0,,So you've been sneaking out\Nat night?
+Dialogue: 0,0:12:36.08,0:12:38.32,Default,,0,0,0,,Wait, is Appa even sick?
+Dialogue: 0,0:12:38.44,0:12:41.88,Default,,0,0,0,,He might be sick of the purple\Nberries I've been feeding him
+Dialogue: 0,0:12:42.00,0:12:44.04,Default,,0,0,0,,but other than that, he's fine.
+Dialogue: 0,0:12:44.16,0:12:46.96,Default,,0,0,0,,I can't believe you lied to\Neveryone so you could help these people.
+Dialogue: 0,0:12:47.08,0:12:49.28,Default,,0,0,0,,I'm sorry,\NI know I shouldn't have.
+Dialogue: 0,0:12:49.40,0:12:50.76,Default,,0,0,0,,No, I think it's great.
+Dialogue: 0,0:12:50.88,0:12:53.52,Default,,0,0,0,,You're like a secret hero.
+Dialogue: 0,0:12:53.64,0:12:55.52,Default,,0,0,0,,Well, if you want to help...
+Dialogue: 0,0:12:55.64,0:12:58.84,Default,,0,0,0,,There's one more thing\NI have to do.
+Dialogue: 0,0:13:07.40,0:13:09.64,Default,,0,0,0,,You want to destroy\Nthis factory?
+Dialogue: 0,0:13:09.72,0:13:12.68,Default,,0,0,0,,Yes, Sokka was just kidding,\Nbut he was right.
+Dialogue: 0,0:13:12.76,0:13:16.12,Default,,0,0,0,,Getting rid of this factory is the only\Nway to help these people permanently.
+Dialogue: 0,0:14:07.32,0:14:08.72,Default,,0,0,0,,Ha-ha...
+Dialogue: 0,0:14:08.80,0:14:12.08,Default,,0,0,0,,Shh, we don't want to\Nwake Sokka.
+Dialogue: 0,0:14:12.40,0:14:14.16,Default,,0,0,0,,Hi... Sokka.
+Dialogue: 0,0:14:14.40,0:14:17.04,Default,,0,0,0,,We were just out\Non a morning walk.
+Dialogue: 0,0:14:17.32,0:14:18.40,Default,,0,0,0,,Really?
+Dialogue: 0,0:14:18.60,0:14:21.68,Default,,0,0,0,,A morning walk?
+Dialogue: 0,0:14:24.84,0:14:26.36,Default,,0,0,0,,I know you're the Painted Lady.
+Dialogue: 0,0:14:26.48,0:14:28.28,Default,,0,0,0,,I know you've been sneaking out\Nat night.
+Dialogue: 0,0:14:28.40,0:14:30.12,Default,,0,0,0,,And I know you've been lying about Appa
+Dialogue: 0,0:14:30.20,0:14:32.60,Default,,0,0,0,,and feeding him\Npurple-izing-tongue berries.
+Dialogue: 0,0:14:35.48,0:14:37.72,Default,,0,0,0,,Katara, what you did put our\Nwhole mission in jeopardy.
+Dialogue: 0,0:14:37.84,0:14:42.16,Default,,0,0,0,,We're leaving right now.
+Dialogue: 0,0:14:42.28,0:14:44.28,Default,,0,0,0,,And how long did you\Nknow about this?
+Dialogue: 0,0:14:44.40,0:14:47.08,Default,,0,0,0,,Hey, I just found out\Nthis morning.
+Dialogue: 0,0:15:07.48,0:15:09.04,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:15:09.16,0:15:11.16,Default,,0,0,0,,Fire Nation soldiers are\Nheading to the village.
+Dialogue: 0,0:15:11.28,0:15:12.80,Default,,0,0,0,,What did you do?
+Dialogue: 0,0:15:12.92,0:15:14.72,Default,,0,0,0,,I kind of destroyed\Ntheir factory.
+Dialogue: 0,0:15:14.84,0:15:15.92,Default,,0,0,0,,You what?
+Dialogue: 0,0:15:16.04,0:15:18.76,Default,,0,0,0,,-It was your idea.\N-I was joking.
+Dialogue: 0,0:15:18.88,0:15:21.96,Default,,0,0,0,,I also said to use spirit magic\Nand made funny noises.
+Dialogue: 0,0:15:22.08,0:15:24.40,Default,,0,0,0,,Did you even\Nthink this through?
+Dialogue: 0,0:15:24.52,0:15:26.24,Default,,0,0,0,,The army's gonna blame\Nthe villagers.
+Dialogue: 0,0:15:26.36,0:15:28.16,Default,,0,0,0,,They're headed there right now\Nto get revenge.
+Dialogue: 0,0:15:28.28,0:15:29.84,Default,,0,0,0,,Well, what was I supposed to do?
+Dialogue: 0,0:15:29.96,0:15:31.56,Default,,0,0,0,,Leave, do nothing.
+Dialogue: 0,0:15:32.84,0:15:33.80,Default,,0,0,0,,No.
+Dialogue: 0,0:15:33.88,0:15:36.96,Default,,0,0,0,,I will never, ever turn my back\Non people who need me.
+Dialogue: 0,0:15:37.44,0:15:39.88,Default,,0,0,0,,I'm going down to the village
+Dialogue: 0,0:15:39.96,0:15:42.76,Default,,0,0,0,,And I am gonna do\Nwhatever I can.
+Dialogue: 0,0:15:46.60,0:15:47.60,Default,,0,0,0,,Wait.
+Dialogue: 0,0:15:47.72,0:15:49.76,Default,,0,0,0,,I'm coming too.
+Dialogue: 0,0:15:49.88,0:15:51.92,Default,,0,0,0,,I thought you didn't\Nwant to help.
+Dialogue: 0,0:15:52.04,0:15:55.40,Default,,0,0,0,,You need me, and I will never\Nturn my back on you.
+Dialogue: 0,0:15:55.52,0:15:59.76,Default,,0,0,0,,Sokka, you really do have\Na heart.
+Dialogue: 0,0:15:59.88,0:16:03.32,Default,,0,0,0,,He really does have a heart,\Ndoesn't he?
+Dialogue: 0,0:16:15.48,0:16:17.80,Default,,0,0,0,,I thought we could live\Nas neighbors in peace
+Dialogue: 0,0:16:17.92,0:16:19.40,Default,,0,0,0,,but I guess I was wrong.
+Dialogue: 0,0:16:19.52,0:16:22.04,Default,,0,0,0,,You steal our food,\Nour medicine...
+Dialogue: 0,0:16:22.16,0:16:24.16,Default,,0,0,0,,And then you destroy\Nour factory.
+Dialogue: 0,0:16:24.28,0:16:26.60,Default,,0,0,0,,We didn't do any of that.
+Dialogue: 0,0:16:26.72,0:16:29.48,Default,,0,0,0,,Yeah, the Painted Lady\Nbrought us food.
+Dialogue: 0,0:16:29.60,0:16:32.24,Default,,0,0,0,,She's the one that healed\Nour sick, not your medicine.
+Dialogue: 0,0:16:32.36,0:16:37.00,Default,,0,0,0,,Right, the mysterious\NPainted Lady did it.
+Dialogue: 0,0:16:37.12,0:16:41.92,Default,,0,0,0,,And I suppose she drew the army\Nemblem on your containers, too.
+Dialogue: 0,0:16:43.52,0:16:46.80,Default,,0,0,0,,This is a town of thieves\Nand liars.
+Dialogue: 0,0:16:49.88,0:16:54.32,Default,,0,0,0,,Where's your Painted Lady now?
+Dialogue: 0,0:16:54.44,0:16:57.08,Default,,0,0,0,,We're going to cure the world\Nof this wretched village.
+Dialogue: 0,0:17:16.56,0:17:20.24,Default,,0,0,0,,Light it again.
+Dialogue: 0,0:17:20.36,0:17:23.04,Default,,0,0,0,,Look at that,\Nwhere's it coming from?
+Dialogue: 0,0:17:23.16,0:17:24.64,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:17:24.76,0:17:26.92,Default,,0,0,0,,Something strange is going on.
+Dialogue: 0,0:17:29.20,0:17:30.80,Default,,0,0,0,,It's the Painted Lady.
+Dialogue: 0,0:17:30.92,0:17:32.68,Default,,0,0,0,,She's coming.
+Dialogue: 0,0:17:32.80,0:17:34.56,Default,,0,0,0,,There is no Painted Lady.
+Dialogue: 0,0:17:53.96,0:17:56.76,Default,,0,0,0,,-What is that sound?\N-Maybe it is her.
+Dialogue: 0,0:18:13.40,0:18:15.16,Default,,0,0,0,,Do something.
+Dialogue: 0,0:18:26.20,0:18:28.76,Default,,0,0,0,,Stand your ground.
+Dialogue: 0,0:18:48.72,0:18:50.88,Default,,0,0,0,,I'll take care of you myself.
+Dialogue: 0,0:19:21.00,0:19:23.84,Default,,0,0,0,,Leave this village\Nand never come back.
+Dialogue: 0,0:19:52.12,0:19:53.80,Default,,0,0,0,,I knew you'd come.
+Dialogue: 0,0:19:53.92,0:19:55.20,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:19:55.32,0:19:56.96,Default,,0,0,0,,Painted Lady,\Nyou're the best.
+Dialogue: 0,0:19:57.08,0:20:00.64,Default,,0,0,0,,Me and my brothers\Nreally owe you a lot.
+Dialogue: 0,0:20:00.76,0:20:04.44,Default,,0,0,0,,Hey, wait a minute,\NI know you.
+Dialogue: 0,0:20:04.56,0:20:06.56,Default,,0,0,0,,You're not the Painted Lady.
+Dialogue: 0,0:20:06.68,0:20:09.44,Default,,0,0,0,,You're that colonial girl.
+Dialogue: 0,0:20:09.56,0:20:13.00,Default,,0,0,0,,Yeah, you're the lady\Nthat gave me a fish.
+Dialogue: 0,0:20:13.12,0:20:14.92,Default,,0,0,0,,You've been tricking us.
+Dialogue: 0,0:20:15.04,0:20:17.20,Default,,0,0,0,,You're a waterbender.
+Dialogue: 0,0:20:17.32,0:20:18.84,Default,,0,0,0,,She's a waterbender.
+Dialogue: 0,0:20:18.96,0:20:21.08,Default,,0,0,0,,How dare you act like\Nour Painted Lady?
+Dialogue: 0,0:20:23.92,0:20:27.28,Default,,0,0,0,,Maybe she is a waterbender, but\Nshe was just trying to help you.
+Dialogue: 0,0:20:27.40,0:20:29.88,Default,,0,0,0,,Because of her, that factory\Nwon't be polluting your river
+Dialogue: 0,0:20:30.00,0:20:31.60,Default,,0,0,0,,and the army is gone.
+Dialogue: 0,0:20:31.72,0:20:34.04,Default,,0,0,0,,You should be down on your knees\Nthanking her.
+Dialogue: 0,0:20:34.16,0:20:37.00,Default,,0,0,0,,Sokka, it's OK.
+Dialogue: 0,0:20:37.12,0:20:39.20,Default,,0,0,0,,I shouldn't have acted like\Nsomeone I wasn't
+Dialogue: 0,0:20:39.32,0:20:40.96,Default,,0,0,0,,and I shouldn't have\Ntricked you.
+Dialogue: 0,0:20:41.08,0:20:43.68,Default,,0,0,0,,But I felt like I had to\Ndo something.
+Dialogue: 0,0:20:43.80,0:20:46.76,Default,,0,0,0,,It doesn't matter if\Nthe Painted Lady is real or not.
+Dialogue: 0,0:20:46.88,0:20:50.52,Default,,0,0,0,,Because your problems are real,\Nand this river is real.
+Dialogue: 0,0:20:50.64,0:20:53.04,Default,,0,0,0,,You can't wait around\Nfor someone to help you.
+Dialogue: 0,0:20:53.16,0:20:55.28,Default,,0,0,0,,You have to help yourself.
+Dialogue: 0,0:20:55.40,0:20:58.80,Default,,0,0,0,,She's right,\Nbut what should we do?
+Dialogue: 0,0:20:58.92,0:21:01.92,Default,,0,0,0,,Maybe we can clean\Nthe river.
+Dialogue: 0,0:21:02.04,0:21:05.04,Default,,0,0,0,,Yeah, we can clean the river.
+Dialogue: 0,0:21:08.76,0:21:10.28,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:21:10.40,0:21:13.32,Default,,0,0,0,,You know, you're not so bad\Nfor a waterbender.
+Dialogue: 0,0:21:13.44,0:21:15.76,Default,,0,0,0,,You wouldn't mind keeping that\Na secret, by the way, would you?
+Dialogue: 0,0:21:15.88,0:21:17.44,Default,,0,0,0,,No problem.
+Dialogue: 0,0:21:17.56,0:21:19.72,Default,,0,0,0,,Keeping my mouth shut is\Na personal specialty.
+Dialogue: 0,0:21:19.84,0:21:22.96,Default,,0,0,0,,My brother Shoe, on the other\Nhand, ho, he's a blabbermouth.
+Dialogue: 0,0:21:24.36,0:21:26.44,Default,,0,0,0,,So, Dock, are you gonna\Nhelp us clean?
+Dialogue: 0,0:21:26.56,0:21:29.72,Default,,0,0,0,,No, ma'am, I'm going to get\Nmy other brother, Bushi.
+Dialogue: 0,0:21:29.84,0:21:33.80,Default,,0,0,0,,He loves cleaning rivers.
+Dialogue: 0,0:21:33.92,0:21:35.56,Default,,0,0,0,,All right, I'm Bushi.
+Dialogue: 0,0:21:35.68,0:21:37.48,Default,,0,0,0,,Let's get some\Nriver cleaning done.
+Dialogue: 0,0:21:37.60,0:21:39.64,Default,,0,0,0,,Aha, I knew it.
+Dialogue: 0,0:21:39.76,0:21:41.44,Default,,0,0,0,,I knew you were the same guy.
+Dialogue: 0,0:21:41.56,0:21:44.04,Default,,0,0,0,,You're the shop owner\Nand the boat guy.
+Dialogue: 0,0:21:44.16,0:21:47.00,Default,,0,0,0,,You must be talking about\Nmy brothers, Dock and Shoe.
+Dialogue: 0,0:21:47.12,0:21:48.84,Default,,0,0,0,,No, I just saw you.
+Dialogue: 0,0:21:48.96,0:21:50.84,Default,,0,0,0,,You switched hats and called\Nyourself a different name.
+Dialogue: 0,0:21:50.96,0:21:53.12,Default,,0,0,0,,You know who does that?
+Dialogue: 0,0:21:53.24,0:21:55.24,Default,,0,0,0,,My brother Dock.
+Dialogue: 0,0:21:55.36,0:21:57.00,Default,,0,0,0,,He's crazy.
+Dialogue: 0,0:22:35.20,0:22:37.92,Default,,0,0,0,,Thank you.
